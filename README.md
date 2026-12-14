@@ -2,7 +2,7 @@
 
 ![SwatchPal Banner](artworks/swatchpal-banner.png)
 
-> **Get SwatchPal v1.0.0 on Gumroad ($5):** [**Download SwatchPal →**](https://pkrisppy.gumroad.com/l/jotkxh)
+> **Get SwatchPal v1.1.0 on Gumroad ($5):** [**Download SwatchPal →**](https://pkrisppy.gumroad.com/l/jotkxh)
 >
 > *Blender `4.2 LTS – 5.3+` Extension · Zero External Dependencies · Built by **KP Labs***
 
@@ -21,8 +21,8 @@
 ## Key Features
 
 ### Palette Browser & Library
-- **Color Hunt Browser + Offline Cache:** Browse curated 4-color palettes by category (*Pastel, Pop, Retro, Vintage, Neon, Dark, Warm, Cold, Earth, Gold, Nature, Minimal*) with automatic local JSON caching.
-- **52 Bundled Starter Palettes:** Works completely offline on first launch.
+- **Multi-Provider Browser + Offline Cache:** Switch between **Color Hunt** (curated design palettes), **Lospec** (stylized 4-color pixel/game/NPR ramps), and **Sanzo Wada** (108 classic *Dictionary of Colour Combinations* palettes, 100% offline) with automatic local JSON caching.
+- **52 Bundled Starter Palettes + 108 Sanzo Wada Classics:** Works completely offline on first launch.
 - **Favorites, Custom & Recent:** Star palettes, save custom palettes, and revisit recent history.
 - **Active Swatch Controls:** Edit any swatch, copy individual or all 4 `#RRGGBB` hex codes, **Lock** individual colors while browsing, **Swap** slot order, tweak global **Hue / Saturation / Value**, and inspect luminance/accessibility with **Value (Grayscale) & Colorblind Preview** (*Deuteranopia, Protanopia, Tritanopia*).
 
